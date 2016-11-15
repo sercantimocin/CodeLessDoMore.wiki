@@ -12,7 +12,7 @@ This class prevent repeated try/catch blocks (according to DRY prinsible).It is 
 
   You should put the class in your core project(Recommended)
 
-*Classical Exception Handling*
+***Classical Exception Handling***
 
         public void Division()
         {
@@ -30,7 +30,7 @@ This class prevent repeated try/catch blocks (according to DRY prinsible).It is 
             }
         }
 
-With ExceptionHandler
+**_With ExceptionHandler_**
 
         public void DivisionByZero()
         {
