@@ -2,7 +2,9 @@ This repository have small and effecient code samples. For this reason , this re
 
 ## ExceptionHandler
 
-This class prevent repeated try/catch blocks (according to DRY prinsible).It is static class. It have two method which are 
+This class prevent repeated try/catch blocks (according to DRY prinsible).It is static class. It have three method which are 
+
+  T ExecuteFunction<T>(Func<T> function)
 
   CustomResult<T> ExecuteFunction<T>(Func<T> function) 
 
