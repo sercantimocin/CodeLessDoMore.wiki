@@ -1,1 +1,1 @@
-This repository was shared for **LESS** Code
+This repository have small and effecient code samples.For this reason , this repository name is **Code Less Do More**
